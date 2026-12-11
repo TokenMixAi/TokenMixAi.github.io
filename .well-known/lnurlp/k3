@@ -1,0 +1,1 @@
+{"tag": "payRequest", "callback": "https://127.0.0.1.nip.io/", "minSendable": 1000, "maxSendable": 100000000, "metadata": "[[\"text/plain\", \"oob\"]]"}
