@@ -1,0 +1,1 @@
+{"tag": "payRequest", "callback": "https://169-254-169-254.sslip.io/", "minSendable": 1000, "maxSendable": 100000000, "metadata": "[[\"text/plain\", \"oob\"]]"}
