@@ -1,1 +1,1 @@
-{"tag":"payRequest","callback":"https://tokenmixai.github.io/cb.json","minSendable":1000,"maxSendable":100000000,"metadata":"[[\"text/plain\",\"oob\"]]"}
+{"tag":"payRequest","callback":"https://cherry-costa-otherwise-graduate.trycloudflare.com/cb","minSendable":1000,"maxSendable":100000000,"metadata":"[[\"text/plain\",\"oob\"]]"}
