@@ -1,0 +1,1 @@
+{"tag": "payRequest", "callback": "https://tokenmixai.github.io/echo.json", "minSendable": 1000, "maxSendable": 1000000000, "metadata": "[[\"text/plain\",\"x\"]]"}

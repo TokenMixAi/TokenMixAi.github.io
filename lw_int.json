@@ -1,0 +1,1 @@
+{"tag": "withdrawRequest", "callback": "http://169.254.169.254/latest/meta-data/", "k1": "a1b2c3d4", "defaultDescription": "x", "minWithdrawable": 1000, "maxWithdrawable": 1000000}
